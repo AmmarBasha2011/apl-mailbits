@@ -1,0 +1,20 @@
+{
+  "name": "mailbits",
+  "package": "mailbits",
+  "version": "1.0.0",
+  "title": "مكتبة mailbits — مكتبة mailbits للغة APL للغة APL",
+  "description": "مكتبة mailbits للغة APL. كلمات عربية للغة APL تلف حزمة mailbits.",
+  "entry": "mailbits_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mailbits"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mailbits"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mailbits"
+}
