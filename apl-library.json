@@ -3,7 +3,7 @@
  "package": "mailbits",
  "version": "1.0.0",
  "title": "مكتبة mailbits للغة APL",
- "description": "مكتبة mailbits للغة APL. كلمات عربية للغة APL تلف حزمة mailbits.",
+ "description": "أدوات بريد إلكتروني متنوّعة بأسماء عربية: تحليل العناوين والترويسات.",
  "entry": "mailbits_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
